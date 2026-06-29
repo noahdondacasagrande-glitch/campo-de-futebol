@@ -1,0 +1,202 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: darkgreen;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    overflow-x: hidden;
+    gap: 200px;
+}
+
+.campo{
+    border: 2px solid;
+  background: repeating-linear-gradient(
+    90deg,
+    #387b32,        /* Verde escuro inicial */
+    #387b32 50px,   /* Largura da faixa escura */
+    #4c9345 50px,   /* Transição para o verde claro */
+    #4c9345 100px   /* Largura da faixa clara */
+  );
+    width: 600px;
+    height: 800px;
+    position: relative;
+}
+
+.linha-central{
+    position: absolute;
+    width: 598px;
+    top: 50%;
+    left: 0;
+    height: 2px;
+    background-color: white;
+}
+
+.linha-meta1{
+    position: absolute;
+    width: 250px;
+    top: 15%;
+    left: 30%;
+    height: 2px;
+    background-color: white;
+}
+
+.lateral-cima-direita{
+    position: absolute;
+    width: 130px;
+    top: 8%;
+    left: 59%;
+    height: 2px;
+    background-color: white;
+    transform: rotate(90deg);
+}
+.lateral-cima-exsquerda{
+    position: absolute;
+    width: 130px;
+    top: 8%;
+    left: 20%;
+    height: 2px;
+    background-color: white;
+    transform: rotate(90deg);
+}
+.linha-meta11{
+    position: absolute;
+    width: 125px;
+    top: 8%;
+    left: 39%;
+    height: 2px;
+    background-color: white;
+}
+.lateral-cima-direita-menor{
+    position: absolute;
+    width: 65px;
+    top: 4%;
+    left: 55%;
+    height: 2px;
+    background-color: white;
+    transform: rotate(90deg);
+}
+.lateral-cima-exsquerda-menor{
+    position: absolute;
+    width: 65px;
+    top: 4%;
+    left: 34%;
+    height: 2px;
+    background-color: white;
+    transform: rotate(90deg);
+}
+.linha-meta2{
+    position: absolute;
+    width: 250px;
+    bottom: 15%;
+    left: 30%;
+    height: 2px;
+    background-color: white;
+}
+.lateral-baixo-direita{
+    position: absolute;
+    width: 130px;
+    top: 92%;
+    left: 59%;
+    height: 2px;
+    background-color: white;
+    transform: rotate(90deg);
+}
+.lateral-baixo-exsquerda{
+    position: absolute;
+    width: 130px;
+    top: 92%;
+    left: 20%;
+    height: 2px;
+    background-color: white;
+    transform: rotate(90deg);
+}
+.linha-meta21{
+    position: absolute;
+    width: 125px;
+    top: 92%;
+    left: 39%;
+    height: 2px;
+    background-color: white;
+}
+.lateral-baixo-direita-menor{
+    position: absolute;
+    width: 65px;
+    top: 96%;
+    left: 55%;
+    height: 2px;
+    background-color: white;
+    transform: rotate(90deg);
+}
+.lateral-baixo-exsquerda-menor{
+    position: absolute;
+    width: 65px;
+    top: 96%;
+    left: 34%;
+    height: 2px;
+    background-color: white;
+    transform: rotate(90deg);
+}
+
+.bolao{
+    position: absolute;
+    border-radius: 99px;
+    border: 2px solid white;
+    width: 200px;
+    top: 38%;
+    left: 35%;
+    height: 200px;
+}
+.bolhinha{
+    position: absolute;
+    border-radius: 99px;
+    width: 30px;
+    top: 48.5%;
+    left: 49%;
+    height: 30px;
+    background-color: white;
+}
+
+.bolhinha-falta-cima{
+    position: absolute;
+    border-radius: 99px;
+    width: 15px;
+    top: 11%;
+    left: 49%;
+    height: 15px;
+    background-color: white;
+}
+.bolhinha-falta-baixo{
+    position: absolute;
+    border-radius: 99px;
+    width: 15px;
+    top: 88%;
+    left: 49%;
+    height: 15px;
+    background-color: white;
+}
+.meia-bola-baixo{
+    position: absolute;
+    border: 2px solid white;
+    border-radius: 80px 80px 0 0;
+    width: 100px;
+    top: 78.5%;
+    left: 42%;
+    height: 45px;
+}
+.meia-bola-cima{
+    position: absolute;
+    border: 2px solid white;
+    border-radius: 80px 80px 0 0;
+    width: 100px;
+    top: 15%;
+    left: 42%;
+    height: 45px; 
+    transform: rotate(180deg);
+}
+
+
